@@ -1,0 +1,4 @@
+paper_trade: true
+max_position_usd: 1000.00
+default_urgency: normal
+telegram_level: all

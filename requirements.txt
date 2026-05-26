@@ -1,0 +1,8 @@
+python-dotenv
+aiohttp
+cryptography
+python-telegram-bot==20.7
+pyyaml
+rapidfuzz
+pandas
+pytest

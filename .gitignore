@@ -1,0 +1,12 @@
+.a0proj/
+.env
+secrets.env
+.harness/
+kalshi_key.pem
+data/match_db.sqlite
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
